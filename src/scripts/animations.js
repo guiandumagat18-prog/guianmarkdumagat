@@ -20,25 +20,6 @@ themeButton?.addEventListener("click", () => {
   themeButton.setAttribute("aria-pressed", String(isDark));
 });
 
-// CONTACT FORM
-const contactForm = document.getElementById("contactForm");
-const formNotice = document.getElementById("formNotice");
-
-contactForm?.addEventListener("submit", (e) => {
-  e.preventDefault();
-
-  const name = document.getElementById("name")?.value.trim() || "";
-
-  if (formNotice) {
-    formNotice.textContent =
-      `Thank you, ${name}! Your message has been received.`;
-
-    formNotice.classList.remove("hidden");
-  }
-
-  contactForm.reset();
-});
-
 // SCROLL PROGRESS
 const updateScrollProgress = () => {
   const scrollable =
